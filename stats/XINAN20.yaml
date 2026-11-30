@@ -1,14 +1,51 @@
 username: XINAN20
-updatedAt: 2026-11-30T06:18:55.369Z
-skills: {}
+updatedAt: 2026-11-30T06:50:24.678Z
+skills:
+  teamai:
+    count: 8
+    lastUsed: 2026-11-30T06:49:44.616Z
 interventions:
-  sessions: 1
+  sessions: 2
   interrupt: 0
   toolReject: 0
   correction: 0
 attended:
   interventions:
-    sessions: 1
+    sessions: 2
     interrupt: 0
     toolReject: 0
     correction: 0
+  prompts: 11
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
+  daily:
+    2026-11-30:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 10
+      durationMs: 1346238
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+prompts: 11
+tokens:
+  input: 0
+  output: 0
+  cacheRead: 0
+  cacheCreation: 0
+daily:
+  2026-11-30:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 10
+    durationMs: 1346238
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
