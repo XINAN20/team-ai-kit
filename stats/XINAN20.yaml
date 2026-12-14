@@ -1,21 +1,21 @@
 username: XINAN20
-updatedAt: 2026-12-14T02:41:15.741Z
+updatedAt: 2026-12-14T11:28:16.870Z
 skills:
   teamai:
     count: 8
     lastUsed: 2026-11-30T06:49:44.616Z
 interventions:
-  sessions: 79
+  sessions: 48
   interrupt: 1
   toolReject: 0
-  correction: 17
+  correction: 11
 attended:
   interventions:
-    sessions: 79
+    sessions: 48
     interrupt: 1
     toolReject: 0
-    correction: 17
-  prompts: 552
+    correction: 11
+  prompts: 431
   tokens:
     input: 373663
     output: 95736
@@ -72,27 +72,17 @@ attended:
       costMicros: 0
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
-    2026-12-12:
+    2026-12-13:
       sessionsEnded: 1
       sessionsSucceeded: 0
-      promptTurns: 216
-      durationMs: 30824261
+      promptTurns: 140
+      durationMs: 28551107
       sessionsCorrected: 1
       pricedRequests: 0
       costMicros: 0
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
-    2026-12-13:
-      sessionsEnded: 2
-      sessionsSucceeded: 1
-      promptTurns: 45
-      durationMs: 10425026
-      sessionsCorrected: 0
-      pricedRequests: 0
-      costMicros: 0
-      cacheReadTokens: 0
-      cacheEligibleInputTokens: 0
-prompts: 552
+prompts: 431
 tokens:
   input: 373663
   output: 95736
@@ -149,22 +139,12 @@ daily:
     costMicros: 0
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
-  2026-12-12:
+  2026-12-13:
     sessionsEnded: 1
     sessionsSucceeded: 0
-    promptTurns: 216
-    durationMs: 30824261
+    promptTurns: 140
+    durationMs: 28551107
     sessionsCorrected: 1
-    pricedRequests: 0
-    costMicros: 0
-    cacheReadTokens: 0
-    cacheEligibleInputTokens: 0
-  2026-12-13:
-    sessionsEnded: 2
-    sessionsSucceeded: 1
-    promptTurns: 45
-    durationMs: 10425026
-    sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
     cacheReadTokens: 0
@@ -172,11 +152,11 @@ daily:
 outcomes:
   attended:
     none:
-      sessions: 122
+      sessions: 125
       tokens:
         input: 530430
         output: 106535
-      interventions: 12
+      interventions: 0
     commit:
       sessions: 3
       tokens:
