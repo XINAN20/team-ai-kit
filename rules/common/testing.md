@@ -1,5 +1,7 @@
 # Testing Requirements
 
+This file is the single source of truth for test policy: the coverage threshold, the three required test types, and the AAA/naming conventions. The `tdd` skill covers how to run the red-green loop itself. Do not restate either in `tdd-workflow` or another rule.
+
 ## Minimum Test Coverage: 80%
 
 Test Types (ALL required):
@@ -19,14 +21,9 @@ MANDATORY workflow:
 
 ## Troubleshooting Test Failures
 
-1. Use **tdd-guide** agent
-2. Check test isolation
-3. Verify mocks are correct
-4. Fix implementation, not tests (unless tests are wrong)
-
-## Agent Support
-
-- **tdd-guide** - Use PROACTIVELY for new features, enforces write-tests-first
+1. Check test isolation
+2. Verify mocks are correct
+3. Fix implementation, not tests (unless tests are wrong)
 
 ## Test Structure (AAA Pattern)
 

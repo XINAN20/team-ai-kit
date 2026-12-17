@@ -38,7 +38,7 @@ Before marking code complete:
 
 ## Security Review Triggers
 
-**STOP and use security-reviewer agent when:**
+**STOP and review for security before continuing when:**
 
 - Authentication or authorization code
 - User input handling
@@ -57,18 +57,17 @@ Before marking code complete:
 | MEDIUM | Maintainability concern | **INFO** - Consider fixing |
 | LOW | Style or minor suggestion | **NOTE** - Optional |
 
-## Agent Usage
+## Delegating the Review
 
-Use these agents for code review:
+There are no review agents on disk to call. A second review is a `delegate_task` with `role: "review"`, aimed at the risk that matters:
 
-| Agent | Purpose |
-|-------|---------|
-| **code-reviewer** | General code quality, patterns, best practices |
-| **security-reviewer** | Security vulnerabilities, OWASP Top 10 |
-| **typescript-reviewer** | TypeScript/JavaScript specific issues |
-| **python-reviewer** | Python specific issues |
-| **go-reviewer** | Go specific issues |
-| **rust-reviewer** | Rust specific issues |
+| Focus | How to aim the brief |
+|-------|----------------------|
+| General quality, patterns, best practices | Default review brief |
+| Security, OWASP Top 10 | Name the threat model and the trust boundaries to attack |
+| Language-specific issues | Name the language and its idiom traps |
+
+Delegating to a **different provider or model** than the one that wrote the code is the point: a sibling model repeats the author's blind spots. Verify every finding yourself before acting on it — reviewers produce confident false positives.
 
 ## Review Workflow
 

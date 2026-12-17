@@ -1,30 +1,22 @@
 # Agent Orchestration
 
-## Available Agents
+## Subagents
 
-Located in `~/.claude/agents/`:
+There is no agent registry to populate. Do not look for agent definitions on disk: a subagent is spawned by a tool call, not looked up by name.
 
-| Agent | Purpose | When to Use |
-|-------|---------|-------------|
-| planner | Implementation planning | Complex features, refactoring |
-| architect | System design | Architectural decisions |
-| tdd-guide | Test-driven development | New features, bug fixes |
-| code-reviewer | Code review | After writing code |
-| security-reviewer | Security analysis | Before commits |
-| build-error-resolver | Fix build errors | When build fails |
-| e2e-runner | E2E testing | Critical user flows |
-| refactor-cleaner | Dead code cleanup | Code maintenance |
-| doc-updater | Documentation | Updating docs |
-| rust-reviewer | Rust code review | Rust projects |
-| harmonyos-app-resolver | HarmonyOS app development | HarmonyOS/ArkTS projects |
+- **Native subagent tool** — a child on the current provider and model.
+- **`delegate_task`** — a child on another provider, another model, another checkout, or when the user names a model.
+- **`orchestrator_capabilities`** — call once per thread before the first `delegate_task`, to learn which providers can run child tasks at all.
 
-## Immediate Agent Usage
+A child starts with fresh context. It cannot see this conversation, so the brief must carry the goal, the relevant paths, the constraints, and the shape of the output you want back. A brief that assumes shared context produces a confident answer to the wrong question.
+
+## Immediate Delegation
 
 No user prompt needed:
-1. Complex feature requests - Use **planner** agent
-2. Code just written/modified - Use **code-reviewer** agent
-3. Bug fix or new feature - Use **tdd-guide** agent
-4. Architectural decision - Use **architect** agent
+1. Complex feature request — plan before editing
+2. Code just written or modified — review it
+3. Bug fix or new feature — write the failing test first
+4. Architectural decision — record the reasoning, not just the outcome
 
 ## Parallel Task Execution
 
